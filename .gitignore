@@ -1,0 +1,27 @@
+# Datasets (large files)
+dataset/
+dataset_复用/
+
+# Model weights
+*.pth
+
+# Pickle files
+*.pkl
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Training outputs
+*.png
+*.csv
+*.log
+*.mat
+*.npy
+
+# IDE
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
